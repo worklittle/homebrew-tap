@@ -1,8 +1,8 @@
 class Worklittle < Formula
   desc "Official Worklittle CLI for api.worklittle.com"
   homepage "https://docs.worklittle.com/libraries/cli"
-  url "https://docs.worklittle.com/cli/worklittle-1.11.0.tar.gz"
-  sha256 "7d6dd1268dcfa3c845c5e070cab7b13730c403382b3a8fadb4dd61987479f67e"
+  url "https://docs.worklittle.com/cli/worklittle-1.11.1.tar.gz"
+  sha256 "c8fd54cb27a6c359c0caaa62a94faeefd0d546e3487aec6a2ff7f49c6f7da0d7"
   license "MIT"
 
   depends_on "node"
